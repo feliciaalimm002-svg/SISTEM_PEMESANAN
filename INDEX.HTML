@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplikasi Web Interaktif</title>
+</head>
+<body>
+    <h2>Kalkulator Sederhana</h2>
+
+    <input type="number" id="angka1" placeholder="Angka pertama">
+    <input type="number" id="angka2" placeholder="Angka kedua">
+    <button onclick="hitungTotal()">Hitung</button>
+
+    <h3>Hasil: <span id="hasilOutput">0</span></h3>
+
+    <script>
+        function hitungTotal() {
+            let nilai1 = Number(document.getElementById("angka1").value);
+            let nilai2 = Number(document.getElementById("angka2").value);
+            let total = nilai1 + nilai2;
+            document.getElementById("hasilOutput").innerText = total;
+        }
+    </script>
+</body>
+</html>
